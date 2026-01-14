@@ -1,0 +1,16 @@
+# Archivos y directorios a ignorar
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Archivos específicos de PHP
+*.php~
+
+# Archivos de desarrollo
+.vscode/
+.idea/
+
+# Archivos de mapas CSS (si no son necesarios)
+*.map
